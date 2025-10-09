@@ -1,0 +1,5 @@
+# cmake build dir
+build/
+
+# clangd language server
+.cache/
